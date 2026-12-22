@@ -1,15 +1,6 @@
-console.log("EXECUTEED");
+import dotenv from "dotenv";
+dotenv.config()
 
-import moment from "moment"
+console.log("PORT:", process.env.PORT)
 
-const currentTime = moment().format("YYYY MM DD")
-
-const person: string = "Martin";
-const count: number = 100;
-
-
-// Architectural pattern: MVC, DI, MVP
-
-// MVC = MODEL VIEW CONTROLLER
-
-// Design pattern: Middleware, Decotar
+console.log("MONGO:", process.env.MONGO_URL)
