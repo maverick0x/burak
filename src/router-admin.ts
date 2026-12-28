@@ -10,5 +10,4 @@ routerAdmin.get("/signup", restaurantController.goSignup).post("/signup", restau
 
 /** Product */
 /** User */
-
 export default routerAdmin;

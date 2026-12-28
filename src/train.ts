@@ -7,3 +7,9 @@
         css => SNAKE
     - Error handling
 */
+
+/*
+    Traditional Api
+    Rest Api
+    GraphQL Api
+*/
