@@ -4,8 +4,11 @@ import restaurantController from "./controllers/restaurant.controller";
 
 routerAdmin.get("/", restaurantController.goHome)
 
-routerAdmin.get("/login", restaurantController.goLogin);
+routerAdmin.get("/login", restaurantController.goLogin).post("/login", restaurantController.processLogin);
 
-routerAdmin.get("/signup", restaurantController.goSignup);
+routerAdmin.get("/signup", restaurantController.goSignup).post("/signup", restaurantController.processSignup)
+
+/** Product */
+/** User */
 
 export default routerAdmin;
