@@ -16,27 +16,20 @@
 
 
 // Masalani izohi
-// TASK O: 
+// TASK P:
 
-// Shunday function yozing va u har xil qiymatlardan iborat array qabul qilsin.
-// Va array ichidagi sonlar yig'indisini hisoblab chiqgan javobni qaytarsin
-
-// MASALAN: calculateSumOfNumbers([10, "10", {son: 10}, true, 35]); return 45
-
-// Yuqoridagi misolda array tarkibida faqatgina ikkita yagona son mavjud bular 10 hamda 35
-// Qolganlari nested bo'lib yoki type'lari number emas.
+// Parametr sifatida yagona object qabul qiladigan function yozing.
+// Qabul qilingan objectni nested array sifatida convert qilib qaytarsin
 
 
 // masalani yechimi:
 
-function calculateSumOfNumbers (arr: any[]) {
-    let total = 0;
-    arr.forEach((ele) => {
-        if(typeof ele === "number") {
-            total += ele;
-        }
-    })
-    return total;
+function objectToArray(object: object): any[] {
+    const array: any[] = [];
+    for (const [key, value] of Object.entries(object)) {
+        array.push([key, value]);
+    }
+    return array
 }
 
-console.log(calculateSumOfNumbers([10, "10", {son: 10}, true, 35]));
+console.log(objectToArray({ a: 10, b: 20 }));
