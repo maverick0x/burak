@@ -11,28 +11,27 @@ const restaurantController: T = {};
 restaurantController.goHome = (req: Request, res: Response) => {
     try {
         console.log("goHome")
-        res.send("Home page");
-        // send | json | redirect | end | render
+        res.render("home");
     } catch (err) {
         console.log("Error, goHome:", err);
     }
 };
 
-restaurantController.goLogin = (req: Request, res: Response) => {
+restaurantController.getSignup = async (req: Request, res: Response) => {
     try {
-        console.log("goLogin")
-        res.send("Login page");
+        console.log("getSignup")
+        res.render("signup");
     } catch (err) {
-        console.log("Error, goLogin:", err);
+        console.log("Error, getSignup:", err);
     }
 };
 
-restaurantController.goSignup = async (req: Request, res: Response) => {
+restaurantController.getLogin = (req: Request, res: Response) => {
     try {
-        console.log("goSignup")
-        res.send("Signup page");
+        console.log("getLogin")
+        res.render("login");
     } catch (err) {
-        console.log("Error, goSignup:", err);
+        console.log("Error, getLogin:", err);
     }
 };
 
