@@ -14,6 +14,11 @@
     GraphQL Api
 */
 
+/*
+    Traditional FD => BSSR (Admin) => EJS
+    Modern FD => SPA (User) => REACT
+*/  
+
 
 // Masalani izohi
 // TASK P:
