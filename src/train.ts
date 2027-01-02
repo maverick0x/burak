@@ -21,20 +21,20 @@
 
 
 // Masalani izohi
-// TASK P:
+// TASK Q:
 
-// Parametr sifatida yagona object qabul qiladigan function yozing.
-// Qabul qilingan objectni nested array sifatida convert qilib qaytarsin
+// Shunday function yozing, u 2 ta parametrga ega bo'lib
+// birinchisi object, ikkinchisi string bo'lsin.
+// Agar qabul qilinayotgan ikkinchi string, objectning
+// biror bir propertysiga mos kelsa, 'true', aks holda mos kelmasa 'false' qaytarsin.
 
+// MASALAN: hasProperty({ name: "BMW", model: "M3" }, "model"); return true;
+// Ushbu misolda, 'model' string, objectning propertysiga mos kelganligi uchun 'true' natijani qaytarmoqda
 
 // masalani yechimi:
 
-function objectToArray(object: object): any[] {
-    const array: any[] = [];
-    for (const [key, value] of Object.entries(object)) {
-        array.push([key, value]);
-    }
-    return array
+function hasProperty(object: object, string: string) {
+    return Object.keys(object).includes(string);
 }
 
-console.log(objectToArray({ a: 10, b: 20 }));
+console.log(hasProperty({ name: "BMW", model: "M3" }, "model"));
